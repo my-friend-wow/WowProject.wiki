@@ -28,14 +28,15 @@
 
 ## Issue
 
-- Issue를 잘 활용하면 칸반보드처럼 활용 가능 (GitHub Projects 탭 확인)
+- Issue를 잘 활용하면 칸반보드처럼 활용 가능 (GitHub Projects 탭과 연계)
 
 ## Pull Request
 
 - 최소 한 명이 Approve를 하면, 해당 PR을 Merge 가능하도록 설정했음
   - 코드리뷰를 하기 위함
 
-- Pull Request Template를 설정해두었는데, 미리 생성했던 원하는 이슈의 번호를 적어 연결해주면 PR이 Merge되어 닫힐 때 연결된 Issue도 함께 닫힘 (GitHub Projects 탭과 연계)
+- Pull Request Template를 설정해두었는데, 미리 생성했던 원하는 이슈의 번호를 적어 연결해주면 PR이 Merge되어 닫힐 때 연결된 Issue도 함께 닫힘
+
    ```markdown
    <!--...-->
 
