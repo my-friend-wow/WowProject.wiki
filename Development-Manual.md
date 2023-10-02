@@ -1,3 +1,21 @@
+## API - IP, Port, Document
+카톡방으로 공유한 Notion 페이지를 참고해주세요. 해당 정보는 외부로 유출되면 절대 안됩니다.
+
+## Branch
+
+### Rule
+
+특별한 상황이 아니면 `main` branch에 바로 commit push 하지 않기! branch 생성 후 코드 작업하고 PR을 날려주세요.
+
+### Create Branch
+
+- `main` branch 기반으로 새로운 branch를 생성해주세요.
+  - ex) front-end에서 회원가입 및 로그인 페이지를 구현한다면 → `main` branch에 위치한 상태에서 `$ git branch feat/front-account` 로 branch 생성 후, `$ git checkout feat/front-account`로 이동 후에 작업 시작.
+
+### Branch Name
+
+브랜치 이름은 만약 기능을 새롭게 구현한다면 `feat/~~`으로 하고, 수정한다면 `fix/~~`로 할 것.
+
 ## Commit
 
 ### Commit Message
@@ -24,7 +42,7 @@
 
 ### Python Linter
 
-- [PEP8](https://peps.python.org/pep-0008/)에 따라 클린코드를 작성하기 위하여 workflow 추가. 커밋 한 개당 자동으로 검사해주고, 문제 없다면 커밋 메시지 옆에 ✔ 표시가 뜨며, 문제가 있다면 ❌ 표시가 뜸.
+- [PEP8](https://peps.python.org/pep-0008/)에 따라 클린코드를 작성하기 위하여 workflow를 추가해두었습니다. 커밋 한 개당 자동으로 검사해주고, 문제 없다면 커밋 메시지 옆에 ✔ 표시가 뜨며, 문제가 있다면 ❌ 표시가 뜸.
 
 ## Issue
 
